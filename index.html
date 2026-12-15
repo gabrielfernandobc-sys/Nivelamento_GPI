@@ -122,6 +122,55 @@
   .guide .tip{background:var(--card2);border-left:4px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
   .guide .warn{border-left-color:var(--warn)}.guide table{box-shadow:none;margin:8px 0}
   .guide details.card>summary{font-size:15px}
+  /* guia visual */
+  .gidx{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .gidx a{background:var(--card);border:1px solid var(--bd);border-radius:99px;padding:6px 12px;color:var(--tx);text-decoration:none;font-size:13px}
+  .gidx a:hover{border-color:var(--pri);color:var(--pri)}
+  .gsec{scroll-margin-top:12px}.gsec>h3{margin:26px 0 10px;font-size:18px;display:flex;align-items:center;gap:10px}
+  .gsec>h3 .step{flex:none}
+  .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+  .fstep{flex:1 1 150px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;position:relative}
+  .fstep .ic{font-size:26px;display:block;margin-bottom:6px}.fstep b{display:block;margin-bottom:3px}.fstep small{color:var(--mut)}
+  .fstep .n{position:absolute;top:10px;right:12px;font-weight:800;color:var(--pri);font-size:13px}
+  .fstep.base{border-color:var(--pri);box-shadow:0 0 0 1px var(--pri)}
+  .farrow{align-self:center;color:var(--pri);font-size:22px;font-weight:700}
+  .sheets{display:grid;grid-template-columns:1fr;gap:14px}
+  .sheetin{display:grid;grid-template-columns:minmax(0,3fr) minmax(230px,2fr);gap:18px;align-items:start}
+  .sheetin>div{min-width:0}
+  @media(max-width:900px){.sheetin{grid-template-columns:minmax(0,1fr)}}
+  .sheet{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;min-width:0}
+  .sheet>b{display:block;font-size:15px;margin-bottom:2px}.sheet>small{color:var(--mut);display:block;margin-bottom:10px}
+  .xlwrap{overflow-x:auto;border-radius:10px;border:1px solid #c9ccd1;background:#fff}
+  table.xl{border-collapse:collapse;background:#fff;color:#1f2937;font:12px Calibri,"Segoe UI",sans-serif;border:0;border-radius:0;box-shadow:none;width:100%;min-width:0}
+  table.xl td{border:1px solid #d9dce1;padding:5px 9px;white-space:nowrap;vertical-align:middle}
+  table.xl tr.cl td,table.xl td.rn{background:#eef0f3;color:#6b7280;text-align:center;font-size:11px;padding:3px 6px}
+  table.xl td.h{font-weight:700}
+  table.xl td.req{background:#bbf7d0}table.xl td.use{background:#cfe3ff}table.xl td.opt{background:#ececec}
+  table.xl td.bad{background:#fecaca;color:#7f1d1d}table.xl td.merge{text-align:center;background:#fde68a}
+  .colnotes{list-style:none;padding:0;margin:10px 0;font-size:13px}.colnotes li{margin:4px 0;display:flex;gap:8px;align-items:baseline}
+  .rk{width:11px;height:11px;border-radius:3px;flex:none;display:inline-block;transform:translateY(1px)}
+  .rk.req{background:#22c55e}.rk.use{background:#60a5fa}.rk.opt{background:#9ca3af}
+  .rleg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin:0 0 12px}.rleg span{display:flex;gap:6px;align-items:center}
+  .dd{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .ddc{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;border-top:4px solid var(--ok)}
+  .ddc.no{border-top-color:var(--bad)}.ddc>b{display:block;margin-bottom:8px}.ddc>small{display:block;color:var(--mut);margin-top:8px}
+  .ddc .xlwrap{font-size:11px}
+  .mock{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;position:relative}
+  .mock .mdrop{border:2px dashed var(--pri);border-radius:12px;padding:16px;text-align:center;color:var(--mut)}
+  .mock .mtoast{background:var(--card2);border-left:4px solid var(--pri);border-radius:10px;padding:7px 12px;margin-top:8px;font-size:12px}
+  .mock .mdlg{background:var(--card2);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-top:8px;font-size:13px}
+  .mock .mdlg .fake{border:1px solid var(--bd);border-radius:8px;padding:6px 10px;margin:6px 0;background:var(--card)}
+  .mock .mbtn{display:inline-block;background:var(--pri);color:#fff;border-radius:8px;padding:4px 10px;font-weight:600;font-size:12px}
+  .co{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--warn);color:#111;font-weight:800;font-size:12px;flex:none}
+  .mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+  .colist{list-style:none;padding:0;margin:10px 0 0}.colist li{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+  .ways{counter-reset:w;list-style:none;padding:0;margin:0}.ways li{counter-increment:w;display:flex;gap:10px;margin:8px 0;align-items:flex-start}
+  .ways li::before{content:counter(w);flex:none;width:22px;height:22px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px}
+  .twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .chkbox{margin-top:14px;background:var(--card2);border:1px solid var(--bd);border-radius:14px;padding:12px 14px}
+  .chkbox h3{margin:0 0 6px;font-size:15px}.chkbox ul{list-style:none;padding:0;margin:0}.chkbox li{margin:6px 0;display:flex;gap:8px;align-items:baseline}
+  .tpl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:var(--mut)}
+  .tpl button{padding:5px 12px;font-size:12px}
   .upl{margin:10px 0 0;padding:0;list-style:none;font-size:13px}.upl li{padding:3px 0}
   .layout main{overflow:hidden}
   #tableWrap{overflow-x:auto;border-radius:16px;padding-bottom:4px}
@@ -152,7 +201,7 @@
     <button class="nav on" data-tab="painel" onclick="goTab('painel')"><i>📊</i>Painel de ordens</button>
     <button class="nav" data-tab="planilhas" onclick="goTab('planilhas')"><i>📂</i>Planilhas</button>
     <button class="nav" data-tab="base" onclick="goTab('base')"><i>🗄️</i>Base de dados</button>
-    <button class="nav" data-tab="guia" onclick="goTab('guia')"><i>📖</i>Guia SAP</button>
+    <button class="nav" data-tab="guia" onclick="goTab('guia')"><i>📖</i>Guia de inserção</button>
     <button class="nav" data-tab="regras" onclick="goTab('regras')"><i>⚙️</i>Regras de análise</button>
     <button class="nav" data-tab="entregas" onclick="goTab('entregas')"><i>📦</i>Entregas e backup</button>
   </nav>
@@ -188,7 +237,10 @@
     <div class="drop" id="drop" onclick="fileMulti.click()"><b>⬆ Arraste as planilhas aqui ou clique para escolher</b>
       <small>Pode enviar várias de uma vez. O sistema identifica o tipo (ordens niveladas, operações, materiais) e a <b>semana</b> de cada uma — e pergunta quando tiver dúvida. A planilha das <b>ordens niveladas (GPI)</b> é o padrão: define quais ordens aparecem no painel.</small>
       <input type="file" id="fileMulti" multiple accept=".xlsx,.xls,.csv,.txt" hidden></div>
+    <div class="tpl">Primeira vez? <button class="sec" onclick="goTab('guia')">📖 Ver o guia visual</button> Modelos:
+      <button class="sec" onclick="baixarModelo('gpi')">⬇ GPI</button><button class="sec" onclick="baixarModelo('ops')">⬇ Operações</button><button class="sec" onclick="baixarModelo('mat')">⬇ Materiais</button></div>
     <ul class="upl" id="upLog"></ul>
+    <div class="chkbox" id="checkBox" hidden></div>
     <h3 style="margin:18px 0 4px">Planilhas da semana ativa</h3>
     <div class="grid" id="slots"></div>
     <p class="mut" style="margin:12px 0" id="privNote">🔒 Os arquivos são lidos só no seu navegador. As colunas são reconhecidas automaticamente; corrija nos seletores se precisar — a escolha fica salva.</p>
@@ -204,7 +256,114 @@
   </div></div>
 </section>
 <section class="tab guide" id="tab_guia" hidden>
-  <h2>Guia SAP — como filtrar e extrair as ordens</h2>
+  <h2>Guia de inserção de dados</h2>
+  <nav class="gidx">
+    <a href="#g1">1 · Fluxo da semana</a><a href="#g2">2 · Como cada planilha deve estar</a><a href="#g3">3 · Certo × errado</a>
+    <a href="#g4">4 · Enviar e conferir</a><a href="#g5">5 · Registros no dia a dia</a><a href="#g6">6 · Extrair do SAP</a>
+  </nav>
+
+  <div class="gsec" id="g1"><h3><span class="step">1</span>Fluxo da semana</h3>
+    <div class="flow">
+      <div class="fstep base"><span class="n">1</span><span class="ic">📋</span><b>GPI da semana</b><small>Planilha das ordens niveladas. É a base: define quais ordens entram no painel.</small></div>
+      <div class="farrow">→</div>
+      <div class="fstep"><span class="n">2</span><span class="ic">🔎</span><b>SAP · IW37N</b><small>Operações só das ordens do GPI (andaime, apoio, status).</small></div>
+      <div class="farrow">→</div>
+      <div class="fstep"><span class="n">3</span><span class="ic">📦</span><b>SAP · MB25</b><small>Reservas de material das mesmas ordens.</small></div>
+      <div class="farrow">→</div>
+      <div class="fstep"><span class="n">4</span><span class="ic">⬆️</span><b>Enviar</b><small>Arraste os 3 arquivos juntos na aba Planilhas.</small></div>
+      <div class="farrow">→</div>
+      <div class="fstep"><span class="n">5</span><span class="ic">✅</span><b>Conferir</b><small>Veja a Conferência da semana e abra o Painel de ordens.</small></div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g2"><h3><span class="step">2</span>Como cada planilha deve estar</h3>
+    <div class="rleg"><span><i class="rk req"></i>obrigatória</span><span><i class="rk use"></i>usada na análise</span><span><i class="rk opt"></i>opcional</span>
+      <span>· Os nomes das colunas podem variar: o painel reconhece sinônimos e você ajusta em “Ajustar colunas”.</span></div>
+    <div class="sheets">
+      <div class="sheet"><b>★ Ordens niveladas (GPI)</b><small>Uma linha por ordem · uma semana por arquivo</small><div id="xl_gpi"></div></div>
+      <div class="sheet"><b>Operações (IW37N / IW49N)</b><small>Uma linha por operação</small><div id="xl_ops"></div></div>
+      <div class="sheet"><b>Materiais (MB25)</b><small>Uma linha por item de reserva</small><div id="xl_mat"></div></div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g3"><h3><span class="step">3</span>Certo × errado</h3>
+    <div class="dd">
+      <div class="ddc"><b>✅ Cabeçalho em uma linha só</b>
+        <div class="xlwrap"><table class="xl"><tr><td class="h req">Ordem</td><td class="h use">Semana</td><td class="h use">Descrição</td></tr><tr><td>4000101</td><td>48</td><td>Troca de válvula</td></tr></table></div>
+        <small>Títulos e linhas em branco acima do cabeçalho são ignorados automaticamente, mas o ideal é começar na linha 1.</small></div>
+      <div class="ddc no"><b>❌ Cabeçalho mesclado ou em duas linhas</b>
+        <div class="xlwrap"><table class="xl"><tr><td class="h merge" colspan="2">Dados da ordem</td><td class="h merge">Plan.</td></tr><tr><td class="h">Nº</td><td class="h">Texto</td><td class="h">Sem.</td></tr><tr><td>4000101</td><td>Troca de válvula</td><td>48</td></tr></table></div>
+        <small>Desfaça as mesclagens e deixe um nome por coluna.</small></div>
+      <div class="ddc no"><b>❌ Linhas de total, subtotal ou separadores</b>
+        <div class="xlwrap"><table class="xl"><tr><td>4000101</td><td>Troca de válvula</td></tr><tr><td class="bad" colspan="2"><b>MECÂNICA — 12 ordens</b></td></tr><tr><td class="bad">TOTAL</td><td class="bad">37</td></tr></table></div>
+        <small>Essas linhas viram “ordens” falsas ou são descartadas. Envie só os dados.</small></div>
+      <div class="ddc"><b>✅ Número da ordem só com dígitos</b>
+        <div class="xlwrap"><table class="xl"><tr><td class="h req">Ordem</td></tr><tr><td>4000101</td></tr><tr><td>000004000102</td></tr></table></div>
+        <small>Zeros à esquerda não atrapalham. Textos como “OM 4000101” também são limpos, mas evite.</small></div>
+      <div class="ddc no"><b>❌ Semanas misturadas no mesmo GPI</b>
+        <div class="xlwrap"><table class="xl"><tr><td class="h req">Ordem</td><td class="h use">Semana</td></tr><tr><td>4000101</td><td>48</td></tr><tr><td>4000201</td><td class="bad">49</td></tr></table></div>
+        <small>O painel vai perguntar de qual semana é. Prefira um arquivo por semana.</small></div>
+      <div class="ddc"><b>✅ Arquivo .xlsx com a semana no nome</b>
+        <div class="mrow"><code>GPI_sem48.xlsx</code><code>operacoes_sem48.xlsx</code><code>materiais_sem48.xlsx</code></div>
+        <small>O “sem48” no nome ajuda o painel a acertar a semana de operações e materiais.</small></div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g4"><h3><span class="step">4</span>Enviar e conferir</h3>
+    <div class="twocol">
+      <div class="mock">
+        <div class="mdrop">⬆ <b>Arraste as planilhas aqui</b><br><small>GPI_sem48.xlsx · operacoes_sem48.xlsx · materiais_sem48.xlsx</small></div>
+        <div class="mtoast">✔ Ordens niveladas (GPI) → Semana 48 — coluna Semana = 48</div>
+        <div class="mtoast">✔ Operações → Semana 48 — 100% das ordens estão no GPI da semana 48</div>
+        <div class="mtoast">✔ Materiais → Semana 48 — nome do arquivo ("sem48")</div>
+        <div class="mdlg"><b>De qual semana é esta planilha?</b><div class="mut">reservas.xlsx (Materiais). Não encontrei a semana no arquivo nem no nome.</div>
+          <div class="fake">Semana 48 ▾</div><div class="fake mut">ou digite outra semana (ex.: 49)</div><span class="mbtn">Confirmar</span></div>
+      </div>
+      <div>
+        <p style="margin:0 0 8px"><b>Como o painel descobre a semana</b> (nesta ordem):</p>
+        <ol class="ways">
+          <li><span>Pela coluna <b>Semana</b> da planilha (normal no GPI).</span></li>
+          <li><span>Pelo <b>nome do arquivo</b>: “sem48”, “semana 48”, “S48”, “W48”.</span></li>
+          <li><span>Pelas <b>ordens</b>: operações e materiais vão para a semana cujo GPI tem as mesmas ordens.</span></li>
+          <li><span>Se ainda houver dúvida, ele <b>pergunta</b> (janela ao lado).</span></li>
+        </ol>
+        <p style="margin:14px 0 8px"><b>Depois de enviar</b>, confira na aba Planilhas:</p>
+        <div class="mock" style="padding:10px 12px">
+          <div class="mrow"><span class="dot ok">ok</span> GPI: 42 ordens.</div>
+          <div class="mrow"><span class="dot warn">atenção</span> 3 ordem(ns) do GPI sem operações no SAP: 4000107, 4000115… Confira o filtro da IW37N.</div>
+          <div class="mrow"><span class="dot na">info</span> 5 ordem(ns) na planilha de materiais fora do GPI (ignoradas).</div>
+        </div>
+        <p class="mut" style="margin:8px 0 0">Enviou na semana errada? Em <b>Base de dados</b> use “Alterar semana” ou “Excluir”.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g5"><h3><span class="step">5</span>Registros no dia a dia</h3>
+    <div class="twocol">
+      <div class="mock">
+        <div class="mrow"><span class="co">1</span><span>Responsável</span><span class="fake" style="border:1px solid var(--bd);border-radius:8px;padding:4px 10px;flex:1">Ana Souza</span></div>
+        <div class="mrow"><span class="co">2</span><b>4000101</b> Troca de válvula P-101 <span class="dot warn">aguardando entrega</span></div>
+        <div style="padding-left:32px;font-size:13px">
+          <div class="mrow">10001 Válvula gaveta 4" — reservado 1, baixado 1 <span class="co">3</span><span class="deliv"><input type="checkbox" checked disabled> entregue — Ana, 15/12 09:40</span></div>
+          <div class="mrow"><span class="co">4</span><span class="deliv"><input type="checkbox" disabled> relatório do técnico concluído</span>
+            <span class="co">5</span><span>Replanejamento: <span class="fake" style="border:1px solid var(--bd);border-radius:8px;padding:3px 8px">não necessário ▾</span></span></div>
+          <div class="mrow"><span class="co">6</span><span>Ajuste: Andaime <span class="fake" style="border:1px solid var(--bd);border-radius:8px;padding:3px 8px">ok / pronto ▾</span> <i class="mut">“liberado em campo”</i></span></div>
+          <div class="mrow"><span class="co">7</span><span class="dot ok">✅ tudo certo</span></div>
+        </div>
+      </div>
+      <ul class="colist">
+        <li><span class="co">1</span><span>Preencha o <b>Responsável</b> no menu lateral uma vez. Todo registro guarda quem fez e quando.</span></li>
+        <li><span class="co">2</span><span>No <b>Painel de ordens</b>, clique na linha da ordem para abrir os detalhes.</span></li>
+        <li><span class="co">3</span><span>Marque <b>entregue</b> no momento da entrega real do material já baixado no SAP.</span></li>
+        <li><span class="co">4</span><span>Quando o técnico terminar e fizer o relatório, marque <b>relatório concluído</b>.</span></li>
+        <li><span class="co">5</span><span>Informe o <b>replanejamento</b>: “não necessário” ou “necessário” (com o motivo).</span></li>
+        <li><span class="co">6</span><span>Se o status automático estiver errado, use os <b>ajustes manuais</b> e escreva o motivo. “Automático” desfaz.</span></li>
+        <li><span class="co">7</span><span>Com relatório pronto, materiais entregues e sem replanejamento, a ordem fica <b>✅ tudo certo</b>.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="gsec" id="g6"><h3><span class="step">6</span>Extrair do SAP</h3></div>
   <div class="card"><div class="body">
     <p style="margin:0 0 8px">O painel usa <b>3 planilhas</b>. A das ordens niveladas (GPI) vem do nivelamento; as outras duas saem do SAP e devem trazer <b>só as ordens do GPI</b> da semana:</p>
     <table><tr><th>Planilha no painel</th><th>Transação SAP</th><th>O que traz</th></tr>
@@ -343,7 +502,10 @@ function riskStatus(v){ const t=String(v==null?'':v).trim();
 const state = {gpi:null,ops:null,mat:null};   // {headers, rows, map}
 
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
-const normOrd = v => String(v==null?'':v).trim().replace(/\.0+$/,'').replace(/^0+/,'');
+// número da ordem: ignora ".0" do Excel, zeros à esquerda e textos como "OM 4000101" ou "4.000.101"
+const normOrd = v => { let s=String(v==null?'':v).trim().replace(/\.0+$/,'');
+  if(s&&!/^\d+$/.test(s)){ const m=s.replace(/(\d)[.\s](?=\d)/g,'$1').match(/\d{5,}/); if(m) s=m[0]; }
+  return s.replace(/^0+/,''); };
 function num(v){ if(typeof v==='number')return v; let s=String(v||'').trim(); if(!s)return 0;
   if(s.includes(',')) s=s.replace(/\./g,'').replace(',','.'); const n=parseFloat(s.replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n; }
 
@@ -499,13 +661,28 @@ async function detectWeek(tipo,rows,fname){
   }
   return {semana:WEEK||'',sure:false,how:'Não encontrei a semana no arquivo nem no nome.'};
 }
+// lê a aba como tabela, achando a linha do cabeçalho (ignora títulos, logos e linhas em branco acima)
+let KNOWN=null;
+function sheetRows(ws){
+  if(!KNOWN) KNOWN=[...new Set(Object.values(SLOTS).flatMap(s=>Object.values(s.fields).flat()).map(norm))].filter(k=>k.length>=3);
+  const aoa=XLSX.utils.sheet_to_json(ws,{header:1,defval:'',raw:true,blankrows:true}), r0=ws['!ref']?XLSX.utils.decode_range(ws['!ref']).s.r:0;
+  let hr=0,score=0;
+  aoa.slice(0,25).forEach((r,i)=>{ const sc=r.filter(c=>typeof c==='string'&&KNOWN.some(k=>{const n=norm(c); return n===k||n.startsWith(k+' ')||n.startsWith(k);})).length; if(sc>score){score=sc;hr=i;} });
+  const seen={}, hdr=(aoa[hr]||[]).map((h,j)=>{ let n=String(h).trim()||('Coluna '+(j+1)); if(seen[n]) n=n+' ('+(++seen[n])+')'; else seen[n]=1; return n; });
+  const rows=aoa.slice(hr+1).filter(r=>r.some(c=>c!==''&&c!=null)).map(r=>{ const o={}; hdr.forEach((h,j)=>o[h]=r[j]===undefined?'':r[j]); return o; });
+  return {rows,headerRow:r0+hr+1,score};
+}
 function readRows(file){ return new Promise((ok,fail)=>{ const r=new FileReader();
   r.onerror=()=>fail(new Error('não foi possível ler o arquivo'));
   r.onload=e=>{ try{ let wb;
       if(/\.(csv|txt)$/i.test(file.name)){   // texto do SAP/Excel costuma vir em Windows-1252: decodifica certo para manter acentos
         const buf=new Uint8Array(e.target.result); let txt; try{ txt=new TextDecoder('utf-8',{fatal:true}).decode(buf); }catch(x){ txt=new TextDecoder('windows-1252').decode(buf); }
         wb=XLSX.read(txt.replace(/^\uFEFF/,''),{type:'string'}); }
-      else wb=XLSX.read(e.target.result,{type:'array'}); ok(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{defval:'',raw:true})); }catch(x){ fail(x); } };
+      else wb=XLSX.read(e.target.result,{type:'array'});
+      // escolhe a aba com cabeçalho mais reconhecível (normalmente a primeira)
+      let best=null;
+      wb.SheetNames.forEach(n=>{ const r=sheetRows(wb.Sheets[n]); if(!best||r.score>best.score||(!best.rows.length&&r.rows.length)) best={...r,sheet:n}; });
+      const rows=best.rows; rows.meta={sheet:best.sheet,headerRow:best.headerRow,nSheets:wb.SheetNames.length,first:best.sheet===wb.SheetNames[0]}; ok(rows); }catch(x){ fail(x); } };
   r.readAsArrayBuffer(file); }); }
 
 // ----- envio (vários arquivos; GPI primeiro) -----
@@ -531,7 +708,8 @@ async function handleFiles(files,forceTipo){
       const rec={tipo:it.tipo,semana,name:it.file.name,quem:who(),rows:it.rows};
       const id=await store.add(rec);
       DBM.push({id,tipo:it.tipo,semana,name:it.file.name,quem:who(),ts:nowStr(),nlinhas:it.rows.length}); ROWS.set(id,it.rows);
-      last=semana; toast(`✔ ${TIPO[it.tipo]} → ${wkLabel(semana)} (${it.rows.length} linhas) — ${how}`);
+      const mt=it.rows.meta||{}, extra=[(mt.nSheets>1?`aba “${mt.sheet}”`:''),(mt.headerRow>1?`cabeçalho na linha ${mt.headerRow}`:'')].filter(Boolean).join(', ');
+      last=semana; toast(`✔ ${TIPO[it.tipo]} → ${wkLabel(semana)} (${it.rows.length} linhas) — ${how}${extra?' · '+extra:''}`);
     }catch(e){ toast(`⚠ ${it.file.name}: ${e.message}`); setStatus(false); }
   }
   if(last!==undefined){ await refreshDb(); WEEK=last; await applyWeek(); }
@@ -754,7 +932,50 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 function fillSelect(id,vals){ const el=document.getElementById(id), cur=el.value;
   el.innerHTML='<option value="">todas</option>'+vals.map(v=>`<option ${v===cur?'selected':''}>${esc(v)}</option>`).join(''); }
 
+// ---------- conferência da semana: as planilhas do SAP batem com o GPI? ----------
+function renderCheck(){
+  const el=document.getElementById('checkBox'); if(!el) return;
+  const items=[], lst=a=>a.slice(0,10).join(', ')+(a.length>10?` … (+${a.length-10})`:'');
+  const set=k=>{ if(!state[k]) return null; const c=state[k].map.ordem;
+    if(!c){ items.push(['bad',`${TIPO[k]}: coluna da ordem não reconhecida. Abra “Ajustar colunas”.`]); return null; }
+    return new Set(state[k].rows.map(r=>normOrd(r[c])).filter(Boolean)); };
+  const g=set('gpi'), o=set('ops'), m=set('mat');
+  if(!state.gpi&&!state.ops&&!state.mat){ el.hidden=true; return; }
+  if(!state.gpi) items.push(['bad','Falta a planilha das ordens niveladas (GPI) nesta semana.']);
+  else if(g) items.push(['ok',`GPI: ${g.size} ordens.`]);
+  if(g&&!state.ops) items.push(['warn','Falta a planilha de operações (IW37N): andaime e apoio não serão avaliados.']);
+  if(g&&o){ const miss=[...g].filter(x=>!o.has(x)), extra=[...o].filter(x=>!g.has(x));
+    items.push(miss.length?['warn',`${miss.length} ordem(ns) do GPI sem operações no SAP: ${lst(miss)}. Confira o filtro da IW37N.`]:['ok','Todas as ordens do GPI têm operações.']);
+    if(extra.length) items.push(['na',`${extra.length} ordem(ns) na planilha de operações fora do GPI (ignoradas).`]); }
+  if(g&&!state.mat) items.push(['warn','Falta a planilha de materiais (MB25): material não será avaliado.']);
+  if(g&&m){ const com=[...g].filter(x=>m.has(x)).length, extra=[...m].filter(x=>!g.has(x));
+    items.push(['ok',`${com} ordem(ns) do GPI com reserva de material.`]);
+    if(extra.length) items.push(['na',`${extra.length} ordem(ns) na planilha de materiais fora do GPI (ignoradas).`]); }
+  const LB={ok:'ok',warn:'atenção',bad:'falta',na:'info'};
+  el.hidden=false; el.innerHTML='<h3>Conferência da semana</h3><ul>'+items.map(([s,t])=>`<li><span class="dot ${s}">${LB[s]}</span><span>${esc(t)}</span></li>`).join('')+'</ul>';
+}
+
+// ---------- modelos de planilha e guia visual ----------
+const MODELOS={
+  gpi:{arq:'modelo_GPI_sem48.xlsx',cols:[['Ordem','req','Número da ordem no SAP'],['Semana','use','Semana do nivelamento (ex.: 48)'],['Descrição','use','Texto da ordem'],['Disciplina','use','MEC, ELE, INS, CAL…'],['Risco nível 2','use','Realizada / Pendente / Não se aplica']],
+    rows:[[4000101,48,'Troca de válvula P-101','MEC','Realizada'],[4000102,48,'Calibração PT-205','INS','Pendente'],[4000103,48,'Reparo de estrutura TQ-3','CAL','Não se aplica']]},
+  ops:{arq:'modelo_operacoes_sem48.xlsx',cols:[['Ordem','req','Mesmo número do GPI'],['Operação','use','0010, 0020…'],['Texto breve operação','use','É aqui que o painel acha o “andaime”'],['Centro Trab','use','Define a disciplina de apoio'],['Status do sistema','use','CNF / ENCE = operação concluída']],
+    rows:[[4000101,'0010','Montagem de andaime','AND-01','CNF'],[4000101,'0020','Trocar válvula','MEC-01','LIB'],[4000101,'0030','Isolamento elétrico','ELE-01','LIB']]},
+  mat:{arq:'modelo_materiais_sem48.xlsx',cols:[['Ordem','req','Mesmo número do GPI'],['Material','use','Código do material'],['Descrição material','opt','Ajuda a conferir'],['Qtd Reservada','use','Quantidade necessária'],['Qtd Retirada','use','Quantidade já baixada no SAP']],
+    rows:[[4000101,10001,'Válvula gaveta 4"',1,1],[4000101,10002,'Junta espiralada',2,0],[4000103,20001,'Eletrodo E7018',5,5]]}
+};
+function xlMock(k){ const M=MODELOS[k], L='ABCDEFGH';
+  let h=`<div class="xlwrap"><table class="xl"><tr class="cl"><td></td>${M.cols.map((c,i)=>`<td>${L[i]}</td>`).join('')}</tr>`;
+  h+=`<tr><td class="rn">1</td>${M.cols.map(c=>`<td class="h ${c[1]}">${esc(c[0])}</td>`).join('')}</tr>`;
+  M.rows.forEach((r,i)=>{ h+=`<tr><td class="rn">${i+2}</td>${r.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`; });
+  return `<div class="sheetin"><div>`+h+`</table></div></div><div><ul class="colnotes" style="margin-top:0">${M.cols.map(c=>`<li><i class="rk ${c[1]}"></i><span><b>${esc(c[0])}</b> — ${esc(c[2])}</span></li>`).join('')}</ul>
+    <button class="sec" onclick="baixarModelo('${k}')">⬇ Baixar modelo (.xlsx)</button></div></div>`; }
+function baixarModelo(k){ const M=MODELOS[k], ws=XLSX.utils.aoa_to_sheet([M.cols.map(c=>c[0]),...M.rows]);
+  ws['!cols']=M.cols.map(c=>({wch:Math.max(12,c[0].length+6)}));
+  const wb=XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb,ws,'Dados'); XLSX.writeFile(wb,M.arq); }
+
 function render(){
+  renderCheck();
   let all=consolidate();
   const listTxt=document.getElementById('fList').value;
   const list=new Set(listTxt.split(/[\s,;]+/).map(normOrd).filter(Boolean));
@@ -822,6 +1043,7 @@ function exportXlsx(){
 { const li=document.getElementById('logoImg'); if(li.complete&&!li.naturalWidth) logoFallback(li); }   // o erro de carga pode ter ocorrido antes do script
 try{ const t=localStorage.getItem('tab'); if(t&&document.getElementById('tab_'+t)) goTab(t); }catch(e){}
 try{ fWho.value=localStorage.getItem('who')||''; }catch(e){}
+['gpi','ops','mat'].forEach(k=>{ const e=document.getElementById('xl_'+k); if(e) e.innerHTML=xlMock(k); });
 buildSlots(); render(); setStatus(false); fillWeekSel(); renderBase();
 if(SERVER){
   document.getElementById('privNote').innerHTML='🌐 Cada planilha enviada é guardada na <b>base de dados</b> do servidor, por semana, e <b>todos</b> veem o mesmo painel. As colunas são reconhecidas automaticamente; corrija nos seletores se precisar.';
